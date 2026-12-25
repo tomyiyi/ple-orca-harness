@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-11T10:24:20Z",
+  "harness": {
+    "name": "custom-openai",
+    "model_api": "google-cloud/gpt-oss-120b",
+    "tree": "9e766a6ed2ab5f89efacf190b8c24248e29fc320b10e6d0b1c68ead71836a2cf",
+    "files": {
+      ".gitignore": "100644 fda3ba9bfb473fac576abce66431240652b74131",
+      "README.md": "100644 a4fad72e81ca01ccd7ca9e8064cc5944a858a1eb",
+      "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
+      "serve.py": "100644 711cebeceb0656932afc76f6ad3f01f26efbf74c",
+      "submission.yaml": "100644 d92ea363d2377fa0b9cfb87e67430f2e0ff7972f",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "1652f472c1861a6e60f17bad7627053372a99dff",
+    "dirty": false
+  },
+  "tasks": {
+    "wind-diaphragm-shear": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "smoke-wind-01",
+      "trial": "wind-diaphragm-shear__Evt3gWm",
+      "ended": "ok",
+      "reward": 0.079365,
+      "tree": "9e766a6ed2ab5f89efacf190b8c24248e29fc320b10e6d0b1c68ead71836a2cf",
+      "files": {
+        "filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip": "4f86b4f56f7d2f6d4af883b2f9a68c6b8296888a"
+      },
+      "final_message": "0ad1642e3f04dde8cebcbb4102c6c0777345075a",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-mep-routing": {
+      "run": "dev-checks-20261211",
+      "trial": "data-hall-mep-routing__CVM5nUb",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "9e766a6ed2ab5f89efacf190b8c24248e29fc320b10e6d0b1c68ead71836a2cf",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py": "2ac5d411a88615fa9e3062f2f4ef3823919925b2"
+      },
+      "final_message": "cbf322608e79b97fc283ec933608e639e8b5aaa7",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
